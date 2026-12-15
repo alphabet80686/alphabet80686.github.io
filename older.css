@@ -1,0 +1,553 @@
+html {
+  border-right: 1px solid #000000;
+}
+
+html, * {
+  scrollbar-color: #ffcc88 #ff8800;
+}
+
+html, body {
+  overscroll-behavior: none;
+}
+
+body {
+  background-color: #ffdd88;
+  background-image: linear-gradient(#ffcc88, #ffee88);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: Arial, Helvetica, sans-serif;
+  display: block;
+  text-align: left;
+  margin: 0px;
+}
+
+.main {
+  display: block;
+  max-width: 1152px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin: 40px;
+  margin-left: auto;
+  margin-right: auto;
+  scrollbar-color: #ffcc88 #ff8800;
+}
+
+h1 {
+  text-align: center;
+  font-weight: bold;
+  font-style: italic;
+  border: 3px outset #ff8800;
+  background-color: #ffeeaa;
+  color: #ff8800;
+  margin-bottom: 0px;
+  text-shadow: 3px 3px black;
+  letter-spacing: 1px;
+  font-size: 50px;
+  padding: 6px;
+}
+
+h2 {
+  font-weight: bold;
+  font-style: italic;
+  color: white;
+  border: 3px outset #ff8800;
+  background-color: #ff8800;
+  margin-bottom: 0px;
+  font-size: 36px;
+  padding: 2px;
+}
+
+h3 {
+  font-weight: bold;
+  margin-bottom: 0px;
+  font-size: 28px;
+}
+
+h4 {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+h5 {
+  font-style: italic;
+  font-size: 18px;
+}
+
+h6 {
+  font-style: italic;
+  font-size: 14px;
+}
+
+p {
+  font-size: 22px;
+}
+
+ol {
+  font-size: 22px;
+}
+
+ul {
+  font-size: 22px;
+}
+
+li {
+  margin-bottom: 12px;
+}
+
+img {
+  margin-right: 35px;
+  width: 400px;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  float: left;
+  background-color: #ff8800;
+  color: #ffffff;
+}
+
+pre {
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+}
+
+.special {
+  color: #000000;
+  font-style: normal;
+  font-size: 20px;
+  border: 3px outset #ffeeaa;
+  background-color: #ffeeaa;
+  margin-top: 6px;
+  padding-left: 40px;
+  padding-right: 40px;
+  text-align: justify;
+}
+
+#special {
+  padding: 20px 40px;
+  font-size: 22px;
+}
+
+#specialb {
+  display: block;
+}
+
+.navbar {
+  list-style-type: none;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 8px;
+  font-size: 22px;
+  padding: 4px;
+}
+
+a {
+  text-decoration: none;
+  color: #0000ff;
+}
+
+a > img, a img {
+  color: #0000ff;
+  border-color: #0000ff;
+  background-color: #ffffff;
+  padding: 2px;
+}
+
+#samepage {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.navbar > li {
+  display: inline-block;
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+  height: 26px;
+  color: #ffffff;
+  padding: 2px 4px;
+}
+
+.navbar > li {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.navbar a {
+  color: #ffffff;
+}
+
+.nav {
+  background-color: #0000ff;
+  margin: 2px;
+}
+
+.samepage {
+  background-color: #ff0000;
+  margin: 2px;
+}
+
+.urgent {
+  background-color: #bb00bb;
+  margin: 2px;
+}
+
+#button a {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+header {
+  margin-top: 0px;
+  width: 100%;
+  background-color: #ff8800;
+  border-bottom: 2px solid #ffffff;
+}
+
+header.critical {
+  background-color: #ff3333;
+}
+
+header.warning {
+  background-color: #bb7733;
+}
+
+header.good {
+  background-color: #3377bb;
+}
+
+header.death {
+  background-color: #770077;
+}
+
+header > .main {
+  display: block;
+  max-width: 1152px;
+  padding-left: 16px;
+  padding-right: 16px;
+  margin: 0px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+header p, header ol, header ul, header li {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+header a, header > a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+footer {
+  display: block;
+  position: relative;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin-top: 60px;
+  border-top: 4px double #ffffff;
+  background-color: #ff8800;
+}
+
+footer td {
+  display: inline-block;
+  width: 30%;
+  margin-right: 10px;
+  vertical-align: top;
+}
+
+tbody.main {
+  display: block;
+  max-width: 1152px;
+  padding-left: 16px;
+  padding-right: 16px;
+  margin: 0px;
+  margin-top: 20px;
+  padding-bottom: 0px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+footer h1 {
+  margin: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: #ffffff;
+  text-align: left;
+  padding: 0px;
+}
+
+footer h2 {
+  font-weight: bold;
+  font-style: normal;
+  text-transform: uppercase;
+  border: none;
+  background: none;
+  font-size: 20px;
+  text-shadow: 2px 2px #000000;
+  letter-spacing: 8px;
+  padding: 0px;
+  margin: 0px;
+}
+
+footer p, footer ol, footer ul, footer li {
+  color: #ffffff;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px #000000;
+}
+
+footer li {
+  margin-bottom: 6px;
+}
+
+footer a {
+  color: #ffffff;
+  text-shadow: 1px 1px #0000ff;
+}
+
+footer th > p {
+  font-size: 14px;
+  font-weight: normal;
+  letter-spacing: 1px;
+}
+
+iframe {
+  display: block;
+  border: 2px hidden;
+  border-radius: 10px;
+}
+
+.handystory {
+  background-color: #ffd6ff;
+  width: 110%;
+  transform: scale(0.9);
+  transform-origin: 0 0;
+  margin-top: 20px;
+  border: 2px solid #000000;
+}
+
+.strawpoll {
+  margin-top: 12px;
+  margin-bottom: 12px;
+  height: 480px;
+  overflow-y: auto;
+}
+
+.hidden, .printonly {
+  display: none;
+}
+
+/* POTATO POWER */
+
+@media screen and (max-width: 1023px) {
+  h1 {
+    font-size: 32px;
+  }
+  
+  h2 {
+    font-size: 24px;
+  }
+  
+  h3 {
+    font-size: 18px;
+  }
+  
+  h4, p, ol, ul, .special, .navbar, #special {
+    font-size: 16px;
+  }
+  
+  h5 {
+    font-size: 13px;
+  }
+  
+  h6 {
+    font-size: 10px;
+  }
+  
+  img {
+    width: 200px;
+  }
+
+  pre {
+    font-size: 12px;
+  }
+
+  .navbar > li, #button {
+    height: 18px;
+  }
+
+  .navbar > li {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  header p, header ol, header ul, header li {
+    font-size: 12px;
+  }
+
+  footer {
+    display: block;
+    position: relative;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin-top: 60px;
+    border-top: 4px double #ffffff;
+    border-bottom: 4px double #ffffff;
+    background-color: #ff8800;
+  }
+
+  footer td {
+    display: block;
+    width: 100%;
+  }
+
+  footer h2 {
+    display: none;
+  }
+
+  .potatonoshow {
+    display: none;
+  }
+}
+
+/* high-as-a-kite contrast */
+
+@media (forced-colors: active) {
+  html {
+    border-right: none;
+  }
+
+  html, * {
+    scrollbar-color: auto;
+  }
+  
+  body {
+    background-image: none;
+    background-color: canvas;
+  }
+
+  .main {
+    scrollbar-color: auto;
+  }
+
+  h1 {
+    border-color: highlighttext;
+    background-color: highlight;
+    color: highlighttext;
+    text-shadow: none;
+  }
+
+  h2 {
+    color: canvastext;
+    border-color: canvastext;
+    background-color: canvas;
+  }
+
+  img {
+    border-color: canvastext;
+    background: none;
+    color: canvastext;
+  }
+
+  .special {
+    color: canvastext;
+    border-color: canvastext;
+    background-color: canvas;
+  }
+
+  a {
+    text-decoration: underline;
+    color: linktext;
+  }
+
+  #samepage {
+    color: linktext;
+  }
+
+  .navbar > li {
+    border-color: buttonborder;
+    color: buttontext;
+  }
+
+  .navbar a {
+    color: buttontext;
+  }
+
+  .nav {
+    background-color: buttonface;
+  }
+
+  .samepage {
+    background-color: canvas;
+    color: visitedtext;
+  }
+
+  .samepage a, samepage > a {
+    color: visitedtext;
+  }
+
+  .urgent {
+    background-color: buttonface;
+  }
+
+  #button a {
+    color: buttonface;
+  }
+
+  header, header.critical, header.warning, header.good, header.death {
+    background-color: highlight;
+    border-bottom-color: highlighttext;
+  }
+
+  header p, header ol, header ul, header li {
+    color: highlighttext;
+  }
+
+  header a, header > a {
+    color: highlighttext;
+  }
+
+  footer {
+    border-top-color: canvastext;
+    background-color: canvas;
+  }
+
+  footer h1 {
+    background: none;
+    border: none;
+    color: canvastext;
+  }
+
+  footer h2 {
+    border: none;
+    background: none;
+    text-shadow: none;
+  }
+
+  footer p, footer ol, footer ul, footer li {
+    color: canvastext;
+    text-shadow: none;
+  }
+
+  footer a {
+    color: linktext;
+    text-shadow: none;
+  }
+
+  .handystory {
+    background-color: accentcolor;
+    border-color: accentcolor;
+  }
+}
