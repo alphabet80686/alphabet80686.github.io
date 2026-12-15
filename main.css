@@ -12,10 +12,6 @@ html, body {
 
 body {
   background-color: #00bbbb;
-  background-image: url(normal.png);
-  background-attachment: fixed;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
   font-family: Arial, Helvetica, sans-serif;
   display: block;
   text-align: left;
@@ -30,10 +26,6 @@ body {
   margin-left: auto;
   margin-right: auto;
   background-color: #003377;
-  background-image: url(blue.png);
-  background-attachment: fixed;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
   border: 2px solid #ffffff;
   border-radius: 10px;
 }
@@ -138,12 +130,10 @@ table {
 .navbar {
   list-style-type: none;
   margin: 0px;
-  margin-top: 8px;
   font-size: 16px;
   padding: 8px;
   padding-left: 40px;
   background-color: #ffffff;
-  border: none;
 }
 
 .navbar > li {
@@ -245,10 +235,6 @@ footer {
   margin-top: 60px;
   border-top: 4px double #ffffff;
   background-color: #003377;
-  background-image: url(blue.png);
-  background-attachment: fixed;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
 }
 
 footer td {
@@ -271,10 +257,6 @@ tbody.main {
   margin-right: auto;
   border: none;
   background-color: #bbffff;
-  background-image: url(light.png);
-  background-attachment: fixed;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
 }
 
 footer h1 {
@@ -332,16 +314,17 @@ iframe {
   border-radius: 10px;
 }
 
-.handystory {
+iframe.handystory {
   background-color: #ffd6ff;
   width: 110%;
   transform: scale(0.9);
   transform-origin: 0 0;
   margin-top: 20px;
+  margin-bottom: 16px;
   border: 2px solid #ffffff;
 }
 
-.strawpoll {
+iframe.strawpoll {
   margin-top: 12px;
   margin-bottom: 12px;
   height: 480px;
@@ -378,9 +361,6 @@ input[type="submit"], button {
   font-weight: bold;
   padding: 8px;
   background-color: #dddddd;
-  background-image: url(button.png);
-  background-size: contain;
-  background-position: center;
   border: 1px solid #000000;
   color: #000000;
   font-size: 16px;
@@ -411,10 +391,6 @@ legend {
   padding: 20px;
   overflow: auto;
   scrollbar-color: auto;
-  background-image: url(light.png);
-  background-attachment: fixed;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
 }
 
 .document a {
@@ -425,517 +401,50 @@ hr {
   color: #ffffff;
 }
 
-/* POTATO POWER */
-
-
-@media screen and (max-width: 1152px) {
+@supports (background-size: 100% 100%) {
   body {
-    margin: 0px;
+    background-image: url(normal.png);
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
   }
 
-  div.main {
-    border: none;
-    border-bottom: 2px solid #ffffff;
-    border-radius: 0px;
-    margin: 0px;
-  }
-}
-
-@media screen and (max-width: 1023px) {
-  h1 {
-    font-size: 32px;
-  }
-  
-  h2 {
-    font-size: 24px;
-  }
-  
-  h3 {
-    font-size: 18px;
-  }
-  
-  h4, p, ol, ul, .special, .navbar, #special {
-    font-size: 16px;
-  }
-  
-  h5 {
-    font-size: 13px;
-  }
-  
-  h6 {
-    font-size: 10px;
-  }
-  
-  img {
-    width: 200px;
-  }
-
-  pre {
-    font-size: 12px;
-  }
-
-  .navbar > li, #button {
-    font-size: 12px;
-  }
-
-  header p, header a, header ol, header ul, header li {
-    font-size: 12px;
+  .main {
+    background-image: url(blue.png);
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
   }
 
   footer {
-    display: block;
-    position: relative;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    margin-top: 60px;
-    border-top: 4px double #ffffff;
-    border-bottom: 4px double #ffffff;
-    background-color: #77bbff;
+    background-image: url(blue.png);
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
   }
 
-  footer td {
-    display: block;
-    width: 100%;
+  tbody.main {
+    background-image: url(light.png);
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
   }
 
-  footer h2 {
-    display: none;
+  input[type="submit"], button {
+    background-image: url(button.png);
+    background-size: contain;
+    background-position: center;
   }
 
-  .potatonoshow {
-    display: none;
+  .document {
+    background-image: url(light.png);
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
   }
-}
-html {
-  border-right: 1px solid #ffffff;
-}
-
-html, * {
-  scrollbar-color: #003377 #00bbbb;
-}
-
-html, body {
-  overscroll-behavior: none;
-}
-
-body {
-  background-color: #00bbbb;
-  background-image: url(normal.png);
-  background-attachment: fixed;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  font-family: Arial, Helvetica, sans-serif;
-  display: block;
-  text-align: left;
-  margin: 0px;
-}
-
-.main {
-  display: block;
-  max-width: 1152px;
-  padding-top: 20px;
-  margin: 40px;
-  margin-left: auto;
-  margin-right: auto;
-  background-color: #003377;
-  background-image: url(blue.png);
-  background-attachment: fixed;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  border: 2px solid #ffffff;
-  border-radius: 10px;
-}
-
-h1 {
-  text-align: center;
-  font-weight: bold;
-  font-style: italic;
-  color: #ffffff;
-  text-shadow: 3px 3px #ff7700;
-  letter-spacing: 1px;
-  font-size: 50px;
-  margin-top: 20px;
-}
-
-h2 {
-  font-weight: bold;
-  font-style: italic;
-  color: white;
-  margin: 40px;
-  margin-bottom: 0px;
-  font-size: 36px;
-  text-shadow: 2px 2px #ff77ff;
-}
-
-h3 {
-  font-weight: bold;
-  margin-bottom: 0px;
-  font-size: 28px;
-}
-
-h4 {
-  font-weight: bold;
-  font-size: 22px;
-}
-
-h5 {
-  font-style: italic;
-  font-size: 18px;
-}
-
-h6 {
-  font-style: italic;
-  font-size: 14px;
-}
-
-p {
-  font-size: 22px;
-}
-
-ol {
-  font-size: 22px;
-}
-
-ul {
-  font-size: 22px;
-}
-
-li {
-  margin-bottom: 12px;
-}
-
-img {
-  margin-right: 35px;
-  width: 400px;
-  border: 2px solid #ffffff;
-  border-radius: 10px;
-  margin-top: 20px;
-  margin-bottom: 20px;
-  float: left;
-  background-color: #77bbff;
-  color: #ffffff;
-}
-
-pre {
-  overflow: auto;
-}
-
-table {
-  width: 100%;
-}
-
-.special {
-  color: #ffffff;
-  font-style: normal;
-  font-size: 20px;
-  margin-top: 6px;
-  padding-left: 40px;
-  padding-right: 40px;
-  text-align: justify;
-}
-
-#special {
-  padding: 20px 40px;
-  font-size: 22px;
-}
-
-#specialb {
-  display: block;
-}
-
-.navbar {
-  list-style-type: none;
-  margin: 0px;
-  margin-top: 8px;
-  font-size: 16px;
-  padding: 8px;
-  padding-left: 40px;
-  background-color: #ffffff;
-  border: none;
-}
-
-.navbar > li {
-  display: inline-block;
-  color: #000000;
-  margin: 0px;
-  margin-right: 30px;
-  text-transform: uppercase;
-}
-
-.navbar a {
-  color: #000000;
-  font-weight: bold;
-}
-
-.samepage > a {
-  color: #ff0000;
-}
-
-.urgent {
-  color: #bb00bb;
-}
-
-#button a {
-  text-decoration: underline;
-  color: #ffffff;
-}
-
-a {
-  text-decoration: none;
-  color: #77ffff;
-}
-
-a > img, a img {
-  color: #0000ff;
-  border-color: #77ffff;
-  background-color: #000000;
-  padding: 2px;
-}
-
-#samepage {
-  color: #ffffff;
-  text-decoration: underline;
-}
-
-header {
-  margin-top: 0px;
-  width: 100%;
-  background-color: #77bbff;
-  border-bottom: 2px solid #ffffff;
-}
-
-header.critical {
-  background-color: #ff3333;
-}
-
-header.warning {
-  background-color: #bb7733;
-}
-
-header.good {
-  background-color: #3377bb;
-}
-
-header.death {
-  background-color: #770077;
-}
-
-header > .main {
-  display: block;
-  background: none;
-  max-width: 1152px;
-  padding-left: 16px;
-  padding-right: 16px;
-  margin: 0px;
-  padding-top: 12px;
-  padding-bottom: 12px;
-  margin-left: auto;
-  margin-right: auto;
-  border: none;
-}
-
-header p, header ol, header ul, header li {
-  color: #ffffff;
-  font-size: 18px;
-}
-
-header a, header > a {
-  color: #ffffff;
-  text-decoration: underline;
-}
-
-footer {
-  display: block;
-  position: relative;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  margin-top: 60px;
-  border-top: 4px double #ffffff;
-  background-color: #003377;
-  background-image: url(blue.png);
-  background-attachment: fixed;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-}
-
-footer td {
-  display: inline-block;
-  width: 30%;
-  margin-right: 10px;
-  vertical-align: top;
-}
-
-tbody.main {
-  display: block;
-  max-width: 1152px;
-  padding-left: 16px;
-  padding-right: 16px;
-  margin: 0px;
-  margin-top: 20px;
-  margin-bottom: 20px;
-  padding-bottom: 0px;
-  margin-left: auto;
-  margin-right: auto;
-  border: none;
-  background-color: #bbffff;
-  background-image: url(light.png);
-  background-attachment: fixed;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-}
-
-footer h1 {
-  margin: 0px;
-  margin-top: 0px;
-  margin-bottom: 0px;
-  font-size: 28px;
-  background: none;
-  border: none;
-  color: #000000;
-  text-shadow: none;
-  text-align: left;
-  padding: 0px;
-}
-
-footer h2 {
-  font-weight: bold;
-  font-style: normal;
-  text-transform: uppercase;
-  border: none;
-  background: none;
-  font-size: 20px;
-  color: #000000;
-  text-shadow: none;
-  letter-spacing: 8px;
-  padding: 0px;
-  margin: 0px;
-}
-
-footer p, footer ol, footer ul, footer li {
-  color: #ffffff;
-  font-size: 16px;
-  letter-spacing: 1px;
-  color: #000000;
-}
-
-footer li {
-  margin-bottom: 6px;
-}
-
-footer a {
-  color: #ffffff;
-  color: #0000ff;
-}
-
-footer th > p {
-  font-size: 14px;
-  font-weight: normal;
-  letter-spacing: 1px;
-}
-
-iframe {
-  display: block;
-  border: 2px hidden #ffffff;
-  border-radius: 10px;
-}
-
-.handystory {
-  background-color: #ffd6ff;
-  width: 110%;
-  transform: scale(0.9);
-  transform-origin: 0 0;
-  margin-top: 20px;
-  border: 2px solid #ffffff;
-}
-
-.strawpoll {
-  margin-top: 12px;
-  margin-bottom: 12px;
-  height: 480px;
-  overflow-y: auto;
-}
-
-.hidden, .printonly {
-  display: none;
-}
-
-input[type="text"], input[type="email"] {
-  font-family: Arial, Helvetica, sans-serif;
-  padding: 8px;
-  width: 100%;
-  margin-top: 8px;
-  background-color: #ffffff;
-  border: 1px solid #000000;
-  font-size: 16px;
-}
-
-textarea {
-  font-size: 16px;
-  font-family: monospace;
-  padding: 8px;
-  margin-top: 8px;
-  min-width: 100%;
-  max-width: 100%;
-  min-height: 150px;
-  background-color: #ffffff;
-  border: 1px solid #000000;
-}
-
-input[type="submit"], button {
-  font-weight: bold;
-  padding: 8px;
-  background-color: #dddddd;
-  background-image: url(button.png);
-  background-size: contain;
-  background-position: center;
-  border: 1px solid #000000;
-  color: #000000;
-  font-size: 16px;
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-input[type="radio"], input[type="checkbox"] {
-  margin-bottom: 8px;
-  accent-color: #3377bb;
-}
-
-fieldset {
-  border: none;
-  padding-left: 0px;
-  margin: 0px;
-  margin-bottom: 8px;
-}
-
-legend {
-  font-weight: bold;
-}
-
-.document {
-  color: #000000;
-  background-color: #ffffff;
-  border: 1px solid #000000;
-  max-height: 600px;
-  padding: 20px;
-  overflow: auto;
-  scrollbar-color: auto;
-  background-image: url(light.png);
-  background-attachment: fixed;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-}
-
-.document a {
-  color: #0000ff;
-}
-
-hr {
-  color: #ffffff;
 }
 
 /* POTATO POWER */
-
 
 @media screen and (max-width: 1152px) {
   body {
