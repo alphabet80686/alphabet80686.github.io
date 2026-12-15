@@ -223,6 +223,7 @@ header > .main {
   padding-bottom: 12px;
   margin-left: auto;
   margin-right: auto;
+  border: none;
 }
 
 header p, header ol, header ul, header li {
