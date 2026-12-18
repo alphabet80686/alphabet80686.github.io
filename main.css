@@ -1,9 +1,6 @@
-html {
-  border-right: 1px solid #ffffff;
-}
-
 html, * {
   scrollbar-color: #003377 #00bbbb;
+  box-sizing: border-box;
 }
 
 html, body {
@@ -39,6 +36,10 @@ h1 {
   letter-spacing: 1px;
   font-size: 50px;
   margin-top: 20px;
+}
+
+h1 > a {
+  color: #ffffff;
 }
 
 h2 {
@@ -90,7 +91,7 @@ li {
 
 img {
   margin-right: 35px;
-  width: 400px;
+  max-width: 400px;
   border: 2px solid #ffffff;
   border-radius: 10px;
   margin-top: 20px;
@@ -105,7 +106,7 @@ pre {
 }
 
 table {
-  width: 100%;
+  max-width: 100%;
 }
 
 .special {
@@ -115,16 +116,6 @@ table {
   margin-top: 6px;
   padding-left: 40px;
   padding-right: 40px;
-  text-align: justify;
-}
-
-#special {
-  padding: 20px 40px;
-  font-size: 22px;
-}
-
-#specialb {
-  display: block;
 }
 
 .navbar {
@@ -181,7 +172,7 @@ a > img, a img {
 
 header {
   margin-top: 0px;
-  width: 100%;
+  max-width: 100%;
   background-color: #77bbff;
   border-bottom: 2px solid #ffffff;
 }
@@ -239,7 +230,7 @@ footer {
 
 footer td {
   display: inline-block;
-  width: 30%;
+  max-width: 30%;
   margin-right: 10px;
   vertical-align: top;
 }
@@ -321,13 +312,16 @@ iframe.handystory {
   transform-origin: 0 0;
   margin-top: 20px;
   margin-bottom: 16px;
+  margin-left: auto;
+  margin-right: auto;
   border: 2px solid #ffffff;
+  box-sizing: content-box;
 }
 
 iframe.strawpoll {
   margin-top: 12px;
   margin-bottom: 12px;
-  height: 480px;
+  min-height: 480px;
   overflow-y: auto;
 }
 
@@ -338,7 +332,8 @@ iframe.strawpoll {
 input[type="text"], input[type="email"] {
   font-family: Arial, Helvetica, sans-serif;
   padding: 8px;
-  width: 100%;
+  min-width: 100%;
+  max-width: 100%;
   margin-top: 8px;
   background-color: #ffffff;
   border: 1px solid #000000;
@@ -447,6 +442,10 @@ hr {
 /* POTATO POWER */
 
 @media screen and (max-width: 1152px) {
+  html, * {
+    scrollbar-color: #00bbbb #003377;
+  }
+
   body {
     margin: 0px;
   }
@@ -485,7 +484,7 @@ hr {
   }
   
   img {
-    width: 200px;
+    max-width: 200px;
   }
 
   pre {
@@ -514,7 +513,7 @@ hr {
 
   footer td {
     display: block;
-    width: 100%;
+    max-width: 100%;
   }
 
   footer h2 {
@@ -523,5 +522,46 @@ hr {
 
   .potatonoshow {
     display: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  h2 {
+    margin: 20px;
+    margin-top: 40px;
+  }
+
+  p, ol, ul, li, {
+    line-height: 1.3em;
+  }
+
+  .special {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .navbar > li {
+    margin-top: 4px;
+    margin-bottom: 4px;
+  }
+
+  .document {
+    height: 400px;
+  }
+
+  input[type="radio"], input[type="checkbox"] {
+    margin-top: 8px;
+    margin-bottom: 8px;
+  }
+
+  input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  img {
+    max-width: 100%;
   }
 }
