@@ -75,16 +75,9 @@ h6 {
   font-size: 14px;
 }
 
-p {
+p, ol, ul {
   font-size: 22px;
-}
-
-ol {
-  font-size: 22px;
-}
-
-ul {
-  font-size: 22px;
+  hyphens: auto;
 }
 
 li {
@@ -134,7 +127,6 @@ table {
   margin-top: 6px;
   padding-left: 40px;
   padding-right: 40px;
-  hyphens: auto;
 }
 
 .side {
