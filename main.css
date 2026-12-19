@@ -103,6 +103,11 @@ img {
   color: #ffffff;
 }
 
+img.large {
+  width: 100%;
+  max-width: 100%;
+}
+
 pre {
   overflow: auto;
 }
