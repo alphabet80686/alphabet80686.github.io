@@ -21,7 +21,7 @@ body {
   display: block;
   max-width: 1152px;
   padding-top: 20px;
-  margin: 40px;
+  margin-top: 40px;
   margin-left: auto;
   margin-right: auto;
   background-color: #003377;
@@ -253,10 +253,6 @@ header a, header > a {
 
 footer {
   display: block;
-  position: relative;
-  bottom: 0;
-  left: 0;
-  right: 0;
   margin-top: 60px;
   border-top: 4px double #ffffff;
   background-color: #003377;
@@ -264,7 +260,7 @@ footer {
 
 footer td {
   display: inline-block;
-  max-width: 30%;
+  width: 30%;
   margin-right: 10px;
   vertical-align: top;
 }
@@ -274,14 +270,13 @@ tbody.main {
   max-width: 1152px;
   padding-left: 16px;
   padding-right: 16px;
-  margin: 0px;
-  margin-top: 20px;
-  margin-bottom: 20px;
   padding-bottom: 0px;
-  margin-left: auto;
-  margin-right: auto;
   border: none;
   background-color: #bbffff;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 footer h1 {
