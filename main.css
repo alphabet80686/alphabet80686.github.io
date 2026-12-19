@@ -92,6 +92,7 @@ li {
 }
 
 img {
+  margin-left: 0px;
   margin-right: 35px;
   max-width: 400px;
   border: 2px solid #ffffff;
@@ -113,6 +114,8 @@ img.large {
 
 img.right {
   float: right;
+  margin-right: 0px;
+  margin-left: 35px;
 }
 
 pre {
