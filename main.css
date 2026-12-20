@@ -395,6 +395,9 @@ input[type="submit"], button {
   color: #000000;
   font-size: 16px;
   font-family: Arial, Helvetica, sans-serif;
+  background-image: url(button.png);
+  background-size: contain;
+  background-position: center;
 }
 
 input[type="radio"], input[type="checkbox"] {
@@ -458,12 +461,6 @@ hr {
     background-attachment: fixed;
     background-size: 100% 100%;
     background-repeat: no-repeat;
-  }
-
-  input[type="submit"], button {
-    background-image: url(button.png);
-    background-size: contain;
-    background-position: center;
   }
 
   .document {
