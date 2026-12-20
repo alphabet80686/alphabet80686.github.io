@@ -1,8 +1,6 @@
 html, * {
   scrollbar-color: #003377 #00bbbb;
   box-sizing: border-box;
-  -webkit-text-size-adjust: 100%;
-  text-size-adjust: 100%;
 }
 
 html, body {
@@ -433,7 +431,7 @@ hr {
   color: #ffffff;
 }
 
-@supports (background-size: 100% 100%) {
+@supports (background-size: 100% 100%) and (not (-webkit-touch-callout: none)) {
   body {
     background-image: url(normal.png);
     background-attachment: fixed;
