@@ -215,7 +215,7 @@ header {
 }
 
 header.critical {
-  background-color: #ff3333;
+  background-color: #bb3333;
 }
 
 header.warning {
@@ -223,7 +223,7 @@ header.warning {
 }
 
 header.good {
-  background-color: #3377bb;
+  background-color: #337733;
 }
 
 header.death {
