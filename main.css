@@ -366,25 +366,32 @@ iframe.strawpoll {
 
 input[type="text"], input[type="email"] {
   font-family: Arial, Helvetica, sans-serif;
-  padding: 8px;
+  padding: 0px;
+  padding-top: 8px;
+  padding-bottom: 8px;
   min-width: 100%;
   max-width: 100%;
+  margin: 0px;
   margin-top: 8px;
-  background-color: #ffffff;
-  border: 1px solid #000000;
+  background: none;
+  color: #ffffff;
+  border: none;
+  border-bottom: 1px solid #ffffff;
   font-size: 16px;
 }
 
 textarea {
-  font-size: 16px;
   font-family: monospace;
   padding: 8px;
-  margin-top: 8px;
   min-width: 100%;
   max-width: 100%;
-  min-height: 150px;
-  background-color: #ffffff;
-  border: 1px solid #000000;
+  margin: 0px;
+  margin-top: 8px;
+  background: none;
+  color: #ffffff;
+  border: 1px solid #ffffff77;
+  border-bottom-color: #ffffff;
+  font-size: 16px;
 }
 
 input[type="submit"], button {
@@ -402,7 +409,6 @@ input[type="submit"], button {
 
 input[type="radio"], input[type="checkbox"] {
   margin-bottom: 8px;
-  accent-color: #3377bb;
 }
 
 fieldset {
